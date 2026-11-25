@@ -1,5 +1,12 @@
 # Changelog
 
+## v3.1.16 - November 25th, 2026
+
+### Fixed
+
+- Accessibility related minor updates
+- Polling API failure handling fix
+
 ## v3.1.15 - November 21th, 2026
 
 ### Fixed
