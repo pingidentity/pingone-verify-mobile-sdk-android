@@ -1,5 +1,13 @@
 # Changelog
 
+## v4.2.3 - December 10th, 2026
+
+### Fixed
+
+- Microblink capture RedactionMode settings updated
+- NFC Capture theme setting handled
+- Error Codes documentation updated
+
 ## v4.2.2 - October 15th, 2026
 
 ### Fixed
