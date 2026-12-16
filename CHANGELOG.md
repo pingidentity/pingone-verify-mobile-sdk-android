@@ -1,5 +1,11 @@
 # Changelog
 
+## v3.1.17 - December 16th, 2026
+
+### Fixed
+
+- Accessibility traversal handling fixed
+
 ## v3.1.16 - November 25th, 2026
 
 ### Fixed
